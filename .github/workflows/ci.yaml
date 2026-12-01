@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   lint:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     container: ghcr.io/chgl/kube-powertools:v2.7.2@sha256:316230172a1ef02a94c29c711d928a3a03fa58e1c97670bfa51c48fef756f29a
     steps:
       - name: Harden Runner
@@ -101,7 +101,7 @@ jobs:
           kubescape scan framework AllControls --keep-local --format=html --output=kubescape-reports/allcontrols.html charts/
 
   test:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     needs:
       - lint
     strategy:
