@@ -27,7 +27,7 @@ replicaCount: 1
 image: # +doc-gen:ignore
   registry: ghcr.io
   repository: chgl/fhir-server-exporter
-  tag: v3.0.20@sha256:bd0e1459046711c80fe20d957c195be78ac93da3df6e850bbaff7247d703e96e
+  tag: v3.0.21@sha256:582a1455f810a963b90e99ffb9f6c9d37baaa497682e651197dd775d511bfd28
   pullPolicy: IfNotPresent
 
 imagePullSecrets: []
