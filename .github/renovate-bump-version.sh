@@ -42,4 +42,12 @@ for CHART in $CHANGED_CHARTS; do
 
   echo "$CHART: updating Chart.yaml with auto-generated changelog annotation: Updated ${depName} to ${newVersion}"
   yq -i '.annotations."artifacthub.io/changes" = strenv(CHANGELOG_ENTRY)' "$CHART/Chart.yaml"
+
+  if test -f "${CHART}/values.schema.json"; then
+    echo "$CHART: re-generating values.schema.json"
+    # the dependencies' schemas are merged into the chart's schema, so they need to be available locally
+    helm dependency build "${CHART}"
+    # keep the flags in sync with the schema check in .github/workflows/ci.yaml
+    helm schema -c "${CHART}" -a -m -K -k required,title
+  fi
 done
