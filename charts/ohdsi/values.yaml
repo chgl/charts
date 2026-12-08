@@ -326,7 +326,7 @@ atlas:
   image:
     registry: ghcr.io
     repository: ohdsi/atlas3
-    tag: 3.0.1@sha256:64d91a6a176179887b19998d2c8daefc1e44defe53049c82f8ef612c11267c37
+    tag: 3.0.2@sha256:ff01ba7b56b53c97b2bc3ad6a0c69d1972c087e5626900c015e651eead1aff92
     pullPolicy: IfNotPresent
 
   podDisruptionBudget:
