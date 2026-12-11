@@ -37,7 +37,7 @@ for CHART in $CHANGED_CHARTS; do
   minor=$(echo "${version}" | cut -d. -f2)
   patch=$(echo "${version}" | cut -d. -f3)
   patch=$((patch + 1))
-  echo "$CHART: next: ${version}"
+  echo "$CHART: next: ${major}.${minor}.${patch}"
   sed -i "s/^version:.*/version: ${major}.${minor}.${patch}/g" "${CHART}/Chart.yaml"
 
   echo "$CHART: updating Chart.yaml with auto-generated changelog annotation: Updated ${depName} to ${newVersion}"
