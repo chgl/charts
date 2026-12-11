@@ -9,9 +9,15 @@ if [ -z "${depName}" ]; then
 fi
 
 newVersion="${2}"
+newDigest="${3:-}"
 if [ -z "${newVersion}" ]; then
-  echo "Missing argument 'newVersion'" >&2
-  exit 1
+  if [ -z "${newDigest}" ]; then
+    echo "Missing argument 'newVersion' or 'newDigest'" >&2
+    exit 1
+  fi
+  # digest-only updates (e.g. a re-pushed tag) have no new version. For grouped updates, depName lists
+  # all dependencies of the group, but newDigest only belongs to the first one, so don't mention the digest.
+  newVersion="latest digest"
 fi
 
 echo "Changed dep name is: $depName to $newVersion"

@@ -267,7 +267,7 @@
               "type": "string"
             },
             "tag": {
-              "default": "3.0.2@sha256:ff01ba7b56b53c97b2bc3ad6a0c69d1972c087e5626900c015e651eead1aff92",
+              "default": "3.0.2@sha256:103ebf2ab9f2a38ccb7a74925b417b2bc0ec27afe01e42c72388e91421521e74",
               "type": "string"
             }
           },
@@ -2053,7 +2053,7 @@
               "type": "string"
             },
             "tag": {
-              "default": "3.0.2@sha256:440c83f3d3232f854936822ca9cb244ba430f5e4f35ab7ae6e0c537766a771fd",
+              "default": "3.0.2@sha256:2725c110150d85c7946a31cd1a7fd889cdea315aac93610b8afbd2160026903a",
               "type": "string"
             }
           },
