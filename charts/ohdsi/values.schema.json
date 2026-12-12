@@ -1186,6 +1186,10 @@
           "required": [],
           "type": "object"
         },
+        "dnsConfig": {
+          "required": [],
+          "type": "object"
+        },
         "enabled": {
           "description": "Conditional property used in parent chart",
           "title": "enabled",

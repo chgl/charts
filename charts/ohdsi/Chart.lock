@@ -1,9 +1,9 @@
 dependencies:
 - name: postgres
   repository: oci://registry-1.docker.io/cloudpirates
-  version: 0.22.0
+  version: 0.24.0
 - name: common
   repository: oci://ghcr.io/chgl/charts
   version: 0.1.1
-digest: sha256:021b1aab2a5a3811afb9076cc524416c09807d439857e6d0930e2c59d63a0708
-generated: "2026-11-06T13:51:48.128629257Z"
+digest: sha256:39393f3124d59292c90bd0f9e300877f69ea32459aec32b3267b1e620d097f23
+generated: "2026-12-12T05:19:53.58374716Z"
