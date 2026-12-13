@@ -16,7 +16,7 @@ dependencies:
   - name: common
     repository: oci://ghcr.io/chgl/charts
     version: 0.1.1
-version: 0.10.19
+version: 0.10.20
 # renovate: image=ghcr.io/aehrc/pathling
 appVersion: "3.1.0"
 annotations:
@@ -33,4 +33,4 @@ annotations:
     # When using the list of objects option the valid supported kinds are
     # added, changed, deprecated, removed, fixed and security.
     - kind: changed
-      description: "Re-generated the README using helm-docs v1.15.1."
+      description: "Updated docker.io/curlimages/curl to 8.24.0"
