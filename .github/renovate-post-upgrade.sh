@@ -44,4 +44,4 @@ if [ "${depName}" = "kindest/node" ]; then
   exit 0
 fi
 
-docker run --rm -v "${PWD}:/root/workspace" ghcr.io/chgl/kube-powertools:v2.7.7@sha256:b5cc34043fe5beb447637d2782a334b094409e4dbba4e89d4bb02588588d3b1d /root/workspace/.github/renovate-bump-version.sh "${depName}" "${newVersion}"
+docker run --rm -v "${PWD}:/root/workspace" ghcr.io/chgl/kube-powertools:v2.7.9@sha256:9ce6a6ae75674520337c0f693b1c6c9dc0c33425977a76d42bd38ab02b654df9 /root/workspace/.github/renovate-bump-version.sh "${depName}" "${newVersion}"
