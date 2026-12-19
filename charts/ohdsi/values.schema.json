@@ -2357,7 +2357,7 @@
                   "type": "string"
                 },
                 "tag": {
-                  "default": "18.7@sha256:5bf055c7e002b432aea71501b03b09c53097f68e4456a87529efb48637fae579",
+                  "default": "19.0@sha256:f8f9045d6c44914ba11f543c384de341695e210d2af440c6b82a409de20a80c6",
                   "type": "string"
                 }
               },
