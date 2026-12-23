@@ -15,7 +15,7 @@ concurrency:
 jobs:
   lint:
     runs-on: ubuntu-24.04
-    container: ghcr.io/chgl/kube-powertools:v2.7.10@sha256:d045afd834ecd1d5ddac03cd5186ff14b7f1f8a7704ca875f785dd1f74f0956e
+    container: ghcr.io/chgl/kube-powertools:v2.7.11@sha256:dfa2a74096a088d06c5690f313482adaecae52b35b87fc68b745f932f30bdd9b
     steps:
       - name: Harden Runner
         uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
